@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "config_version": "2026-12-12.1",
+  "ttl_seconds": 21600,
+  "rules": {
+    "enabled": true,
+    "grace_min_saves": 2,
+    "grace_min_hours": 24,
+    "after_save_every_n": 3,
+    "after_save_min_hours": 24,
+    "blogroll_snooze_days": 7,
+    "report_events": false
+  },
+  "placements": {
+    "blogroll": { "enabled": true },
+    "after_save": { "enabled": true },
+    "export_done": { "enabled": true },
+    "more_apps": { "enabled": true }
+  },
+  "campaigns": [
+    {
+      "id": "tm-prep-2026-12",
+      "app_key": "trademind_prep",
+      "weight": 1,
+      "placements": ["blogroll", "after_save", "export_done", "more_apps"],
+      "platforms": ["ios", "macos", "android"],
+      "creative": {
+        "title": "TradeMind: Quant Interview",
+        "subtitle": "Mental maths & brain teasers for quant trading interviews.",
+        "cta": "GET",
+        "label": "FROM THE SAME DESK",
+        "icon_url": "https://justinjuyue.github.io/soundblog/ads/img/trademind_prep-icon.png",
+        "image_url": "https://justinjuyue.github.io/soundblog/ads/img/trademind_prep-shot.png",
+        "image_aspect": 0.4615
+      },
+      "localized": {
+        "zh-Hans": { "subtitle": "练习心算与脑筋急转弯，备战量化交易面试。", "cta": "获取" }
+      },
+      "links": {
+        "ios": "https://apps.apple.com/app/apple-store/id6787108658?pt=PT&ct=soundblog_{placement}&mt=8",
+        "macos": "https://apps.apple.com/app/apple-store/id6787108658?pt=PT&ct=soundblog_{placement}&mt=12",
+        "android": "https://play.google.com/store/apps/details?id=com.trademindapp.app&referrer=utm_source%3Dsoundblog%26utm_medium%3Dhouse_ad%26utm_campaign%3D{placement}"
+      }
+    },
+    {
+      "id": "tm-future-2026-12",
+      "app_key": "trademind_future",
+      "weight": 1,
+      "placements": ["blogroll", "after_save", "export_done", "more_apps"],
+      "platforms": ["ios", "macos", "android"],
+      "creative": {
+        "title": "TradeMind Future",
+        "subtitle": "Build ETF strategies by dragging blocks.",
+        "cta": "GET",
+        "label": "FROM THE SAME DESK",
+        "icon_url": "https://justinjuyue.github.io/soundblog/ads/img/trademind_future-icon.png",
+        "image_url": "https://justinjuyue.github.io/soundblog/ads/img/trademind_future-shot.png",
+        "image_aspect": 0.4615
+      },
+      "localized": {
+        "zh-Hans": { "subtitle": "拖拽积木，搭建 ETF 策略。", "cta": "获取" }
+      },
+      "links": {
+        "ios": "https://apps.apple.com/app/apple-store/id6827149853?pt=PT&ct=soundblog_{placement}&mt=8",
+        "macos": "https://apps.apple.com/app/apple-store/id6827149853?pt=PT&ct=soundblog_{placement}&mt=12",
+        "android": "https://play.google.com/store/apps/details?id=com.trademind.future&referrer=utm_source%3Dsoundblog%26utm_medium%3Dhouse_ad%26utm_campaign%3D{placement}"
+      }
+    }
+  ]
+}
